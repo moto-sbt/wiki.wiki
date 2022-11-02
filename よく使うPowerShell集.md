@@ -1,26 +1,46 @@
 # ハード情報を調べるコマンド（windows10, 11）
 `PowerShell`で以下のコマンドを実行する
 
-- シリアル番号, 製品名, 型番 を表示
+### シリアル番号, 製品名, 型番 を表示
 ```ps1
 Get-WmiObject Win32_ComputerSystemProduct
 ```
 
-- OSバージョン情報を表示
+```cmd
+Powershell -command "Get-WmiObject Win32_ComputerSystemProduct"
+```
+
+### OSバージョン情報を表示
 ```ps1
 (Get-WmiObject Win32_OperatingSystem).Caption
 ```
 
-- CPUの情報を表示
+```cmd
+Powershell -command "(Get-WmiObject Win32_OperatingSystem).Caption"
+```
+
+### CPUの情報を表示
 ```ps1
 Get-WmiObject Win32_Processor
 ```
 
-- メモリの情報を表示
+```cmd
+Powershell -command "Get-WmiObject Win32_Processor"
+```
+
+### メモリの情報を表示
 ```ps1
 Get-WmiObject Win32_PhysicalMemory | select PartNumber,SerialNumber,ConfiguredClockSpeed,ConfiguredVoltage,Capacity,DeviceLocator
 ```
-- 容量の情報を表示
+```cmd
+Powershell -command "Get-WmiObject Win32_PhysicalMemory | select PartNumber,SerialNumber,ConfiguredClockSpeed,ConfiguredVoltage,Capacity,DeviceLocator"
+```
+
+### 容量の情報を表示
 ```ps1
 Get-WmiObject Win32_DiskDrive
+```
+
+```cmd
+Powershell -command "Get-WmiObject Win32_DiskDrive"
 ```
