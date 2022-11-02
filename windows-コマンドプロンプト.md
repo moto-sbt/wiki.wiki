@@ -2,3 +2,8 @@
 ```cmd
 powercfg/batteryreport
 ```
+
+# Ctrl＋Alt＋Delete の動作
+```cmd
+explorer.exe shell:::{2559a1f2-21d7-11d4-bdaf-00c04f60b9f0}
+```
