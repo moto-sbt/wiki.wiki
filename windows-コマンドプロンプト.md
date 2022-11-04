@@ -17,3 +17,8 @@ control.exe /name Microsoft.CredentialManager
 ```cmd
 appwiz.cpl
 ```
+
+# LAN内に接続されている機器とIPアドレスの確認
+```cmd
+arp -a
+```
