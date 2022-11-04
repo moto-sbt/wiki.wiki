@@ -12,3 +12,8 @@ explorer.exe shell:::{2559a1f2-21d7-11d4-bdaf-00c04f60b9f0}
 ```cmd
 control.exe /name Microsoft.CredentialManager
 ```
+
+# プログラムと機能を起動
+```cmd
+appwiz.cpl
+```
