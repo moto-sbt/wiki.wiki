@@ -9,8 +9,8 @@
   - `xxx...`
 
 ## Windows Update 無効に設定する
-### サービスでWindows Updateを無効にする
 - https://jp.easeus.com/todo-backup-resource/how-to-stop-auto-update-windows-10.html
+### サービスでWindows Updateを無効にする
 - `win + R`で `services.msc`を実行（サービス）
   - `Windows Update` を無効にする
 ### ローカルグループポリシーエディターで自動更新を停止する
