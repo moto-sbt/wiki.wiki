@@ -46,6 +46,7 @@ Powershell -command "Get-WmiObject Win32_DiskDrive"
 ```
 
 # デスクトップ上のフォルダとファイルを全削除するコマンド
+- 注意: このコマンドを実行すると、デスクトップ上のすべてのファイルやフォルダが削除されます。削除したいものが重要なものである場合は、事前にバックアップを取るようにしてください。
 ```ps1
 Remove-Item -Path "$env:USERPROFILE\Desktop\*" -Recurse -Force
 ```
