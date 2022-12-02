@@ -44,3 +44,8 @@ Get-WmiObject Win32_DiskDrive
 ```cmd
 Powershell -command "Get-WmiObject Win32_DiskDrive"
 ```
+
+# デスクトップ上のフォルダとファイルを全削除するコマンド
+```ps1
+Remove-Item -Path "$env:USERPROFILE\Desktop\*" -Recurse -Force
+```
