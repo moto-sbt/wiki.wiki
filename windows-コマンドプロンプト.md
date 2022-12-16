@@ -22,3 +22,9 @@ appwiz.cpl
 ```cmd
 arp -a
 ```
+
+# Officeライセンスキー下五桁の確認
+2019, 2016
+```cmd
+cscript “%programfiles(x86)%\Microsoft Office\Office16\ospp.vbs” /dstatus
+```
