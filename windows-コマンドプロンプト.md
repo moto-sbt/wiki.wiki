@@ -1,6 +1,6 @@
 # バッテリーレポート
 ```cmd
-powercfg/batteryreport
+powercfg /batteryreport
 ```
 
 # リモートアクセス時に Ctrl＋Alt＋Delete の動作
