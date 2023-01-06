@@ -5,6 +5,6 @@ defaults write "Apple Global Domain" com.apple.mouse.scaling 12.0
 ```
 
 # LAN内に接続されている機器とIPアドレスの確認
-```cmd
+```sh
 arp -a
 ```
