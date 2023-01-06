@@ -1,5 +1,5 @@
 # マウスの軌跡が遅い場合に限界値を超えるコマンド
-12.0 くらいがちょうどよかった
+12.0 くらいがちょうどよかった（SANWA SUPPLYのワイヤレスマウス）
 ```sh
 defaults write "Apple Global Domain" com.apple.mouse.scaling 12.0
 ```
