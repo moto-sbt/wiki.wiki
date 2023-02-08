@@ -28,3 +28,9 @@ arp -a
 ```cmd
 cscript “%programfiles(x86)%\Microsoft Office\Office16\ospp.vbs” /dstatus
 ```
+
+# CPUの温度を確認（
+以下を管理者で実行
+```cmd
+wmic /namespace:\\root\wmi PATH MSAcpi_ThermalZoneTemperature get CurrentTemperature
+```
