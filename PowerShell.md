@@ -45,6 +45,15 @@ Get-WmiObject Win32_DiskDrive
 Powershell -command "Get-WmiObject Win32_DiskDrive"
 ```
 
+### CDドライブの情報を表示
+```ps1
+Get-WmiObject Win32_CDROMDrive
+```
+
+```cmd
+Powershell -command "Get-WmiObject Win32_CDROMDrive"
+```
+
 # デスクトップ上のフォルダとファイルを全削除するコマンド
 - 注意: このコマンドを実行すると、デスクトップ上のすべてのファイルやフォルダが削除されます。削除したいものが重要なものである場合は、事前にバックアップを取るようにしてください。
 ```ps1
