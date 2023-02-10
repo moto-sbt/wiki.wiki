@@ -34,3 +34,8 @@ cscript “%programfiles(x86)%\Microsoft Office\Office16\ospp.vbs” /dstatus
 ```cmd
 wmic /namespace:\\root\wmi PATH MSAcpi_ThermalZoneTemperature get CurrentTemperature
 ```
+　
+# プロダクトキー確認
+```cmd
+wmic path SoftwareLicensingService get OA3xOriginalProductKey
+```
