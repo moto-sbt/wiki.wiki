@@ -18,3 +18,14 @@ arp -a
 
 # Google 日本語入力
 - https://www.google.co.jp/ime/
+
+# Alt + Tab
+- https://alt-tab-macos.netlify.app/
+
+# Mac → Windows にリモデ接続
+- Microsoft Remote Desktop をインストール
+![image](https://user-images.githubusercontent.com/74887303/220567638-fc09729d-c909-42f3-99e2-94546c819b93.png)
+- windows 側でリモート接続を許可する
+- ローカルアカウントに接続する場合は `コントロール パネル\すべてのコントロール パネル項目\Windows ツール`の`ローカルセキュリティポリシー`で以下を設定
+  - `ローカルアカウントの空のパスワードの使用をコンソールログオンのみに制限する`を無効にする。
+![image](https://user-images.githubusercontent.com/74887303/220568088-a932ebd1-11b6-4357-bcfb-c2c2412680c2.png)
