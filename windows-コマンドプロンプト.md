@@ -45,8 +45,6 @@ wmic path SoftwareLicensingService get OA3xOriginalProductKey
 
 @echo off
 
-setlocal
-
 for /f "tokens=2 delims==" %%a in ('wmic csproduct get identifyingnumber /value') do set serial=%%a
 
 REM シリアル番号を設定
