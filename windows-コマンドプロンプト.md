@@ -62,3 +62,8 @@ if "%serial%"=="%targetSerial%" (
 pause
 
 ```
+
+- `for /f`でループを回す際の変数`%%a`を設定。
+- `"tokens=2 delims=="`のオプションを指定して、WMICコマンドの出力から2番目のトークンを抽出。
+- WMICコマンドを' 'で囲んで実行。`csproduct`クラスから`identifyingnumber`プロパティを取得するため`wmic csproduct get identifyingnumber /value`というコマンドを実行。
+- do以下のsetコマンドで、変数`serial`に取得したシリアル番号を代入。
