@@ -29,6 +29,11 @@ arp -a
 cscript “%programfiles(x86)%\Microsoft Office\Office16\ospp.vbs” /dstatus
 ```
 
+2021
+```cmd
+cscript ospp.vbs /dstatus
+```
+
 # CPUの温度を確認
 以下を管理者で実行。結果を10で割って273を引いたら℃で確認できる。
 ```cmd
