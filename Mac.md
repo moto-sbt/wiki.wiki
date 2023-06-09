@@ -3,6 +3,7 @@
 ```sh
 defaults write "Apple Global Domain" com.apple.mouse.scaling 12.0
 ```
+※コマンド実行後に再起動が必要
 
 # LAN内に接続されている機器とIPアドレスの確認
 ```sh
