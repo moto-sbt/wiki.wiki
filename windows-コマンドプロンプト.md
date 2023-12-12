@@ -40,6 +40,12 @@ wmic /namespace:\\root\wmi PATH MSAcpi_ThermalZoneTemperature get CurrentTempera
 wmic path SoftwareLicensingService get OA3xOriginalProductKey
 ```
 
+# Windowsのライセンス確認
+```cmd
+slmgr -dli
+```
+[参考](https://qiita.com/oishi-d/items/f8115f923376afed5a71)
+
 # 特定のシリアル番号のPCのみ処理する
 ```cmd
 
