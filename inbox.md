@@ -14,6 +14,11 @@ Get-ChildItem "HKLM:\SYSTEM\CurrentControlSet\Control\Print\Environments\Windows
 
 ```
 
+```
+Get-ChildItem "HKLM:\SYSTEM\CurrentControlSet\Control\Print\Printers" | Select-Object -ExpandProperty PSChildName
+
+```
+
 
 ```
 
