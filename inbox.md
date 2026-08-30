@@ -29,3 +29,18 @@ Get-ChildItem "HKLM:\SYSTEM\CurrentControlSet\Control\Print\Monitors" | ForEach-
 }
 
 ```
+
+```
+$base = "HKLM:\SYSTEM\CurrentControlSet\Control\Print\Environments\Windows x64\Drivers\Version-3"
+Get-ChildItem $base | ForEach-Object {
+  $p = Get-ItemProperty $_.PSPath
+  foreach ($k in @("Driver","Data File","Configuration File")) {
+    $f = $p.$k
+    if ($f) {
+      $exists = Test-Path $f
+      if (-not $exists) { "欠落: {0} / {1} = {2}" -f $_.PSChildName, $k, $f }
+    }
+  }
+}
+
+```
