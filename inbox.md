@@ -13,3 +13,14 @@ Write-Host "`n=== 実在するドライバー ==="
 Get-ChildItem "HKLM:\SYSTEM\CurrentControlSet\Control\Print\Environments\Windows x64\Drivers\Version-3" | Select-Object -ExpandProperty PSChildName
 
 ```
+
+
+```
+
+Get-ChildItem "HKLM:\SYSTEM\CurrentControlSet\Control\Print\Monitors" | ForEach-Object {
+  $drv = (Get-ItemProperty $_.PSPath -ErrorAction SilentlyContinue)."Driver"
+  $exists = if ($drv) { Test-Path "C:\Windows\System32\$drv" } else { "値なし" }
+  "{0}  ->  {1}  ->  実在:{2}" -f $_.PSChildName, $drv, $exists
+}
+
+```
